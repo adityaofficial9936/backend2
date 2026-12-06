@@ -9,7 +9,7 @@ class ApiError extends Error {
         this.statusCode = statusCode;
         this.message = message;
         this.data = null;
-        this.stack == stack;
+        // this.stack == stack;
         this.success = false;
         this.errors =  errors;
 

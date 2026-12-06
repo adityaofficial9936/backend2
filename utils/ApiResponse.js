@@ -1,4 +1,4 @@
-class ApiResponse{
+ class ApiResponse{
     constructor(statusCode, data, message= "success", errors = []){
         this.statusCode = statusCode;
         this.data = data;

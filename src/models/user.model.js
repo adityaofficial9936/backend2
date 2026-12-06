@@ -1,4 +1,4 @@
-import mongoose , {Schema}  from "mongoose";
+ import mongoose , {Schema}  from "mongoose";
 
 const userSchema = new Schema(
     {
@@ -97,5 +97,5 @@ userSchema.methods.generateRefreshToken = function(){
         }
     )
 }
-userSchema.methods.generateRefreshTOken = function(){}
+userSchema.methods.generateRefreshToken = function(){}
 export const User = mongoose.model("User", userSchema);
